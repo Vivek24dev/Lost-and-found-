@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/activityview.tsx","./src/components/adminview.tsx","./src/components/authmodal.tsx","./src/components/detailmodal.tsx","./src/components/itemcard.tsx","./src/components/navbar.tsx","./src/components/reportmodal.tsx","./src/data/seed.ts","./src/store/useportalstore.ts"],"version":"5.8.3"}
